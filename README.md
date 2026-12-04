@@ -7,7 +7,7 @@
 
 ## Descripción del programa
 
-Aplicación de escritorio en **C# con Windows Forms** para registrar y calcular los pedidos de la **Pizzería La Toscana**, organizando los controles mediante contenedores (`Panel` y `GroupBox`) para separar los datos del cliente, el tamaño de la pizza, los ingredientes extra, el tipo de entrega, el resumen del cálculo y los botones de acción.
+Aplicación de escritorio desarrollada en **C# con Windows Forms** para gestionar y calcular los pedidos de la **Pizzería La Toscana**, organizando sus controles mediante contenedores (`Panel` y `GroupBox`) para separar los datos del cliente, el tamaño de la pizza, los ingredientes extra, el tipo de entrega, el resumen del cálculo y los botones de acción.
 
 ## Datos de entrada, proceso y salida
 
